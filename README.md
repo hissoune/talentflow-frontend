@@ -91,7 +91,34 @@ src/
 │           └── landing.data.ts
 │
 ├── pages/
+│   ├── auth/
+│   │   ├── components/
+│   │   │   ├── authLayout.tsx
+│   │   │   ├── loginForm.tsx
+│   │   │   └── registerForm.tsx
+│   │   │
+│   │   ├── Login.tsx
+│   │   └── Register.tsx
+│   │
 │   └── LandingPage.tsx
+│
+├── redux/
+│   ├── services/
+│   │   └── baseApi.ts
+│   │
+│   ├── features/
+│   │   └── auth/
+│   │       ├── auth.types.ts
+│   │       ├── loginApi.ts
+│   │       └── registerApi.ts
+│   │
+│   ├── store.ts
+│   ├── hooks.ts
+│   └── listenerMiddleware.ts
+│
+├── utils/
+│   ├── getErrorMessage.ts
+│   └── tokenStorage.ts
 │
 ├── App.tsx
 ├── index.css
@@ -144,7 +171,7 @@ npm run lint
 - [x] Global theme system
 - [x] Shared component foundation
 - [x] Application routing
-- [ ] Authentication pages
+- [x] Authentication pages
 - [ ] Recruiter dashboard
 - [ ] Job management
 - [ ] Candidate management
