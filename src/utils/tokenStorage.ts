@@ -6,6 +6,9 @@ export function getAccessToken(): string | null {
 
 export function setAccessToken(token: string): void {
   localStorage.setItem(TOKEN_KEY, token);
+
+  console.log("Access token set in tokenStorage");
+  console.log("Access token:", token);
 }
 
 export function removeAccessToken(): void {

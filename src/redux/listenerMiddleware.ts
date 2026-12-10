@@ -28,6 +28,8 @@ startAppListening({
   ),
 
   effect: (action) => {
+    console.log("Access token set in listenerMiddleware");
+    console.log("Access token:", action);
     if (
       loginApi.endpoints.login.matchFulfilled(action) ||
       registerApi.endpoints.register.matchFulfilled(action)

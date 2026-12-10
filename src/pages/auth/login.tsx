@@ -19,7 +19,7 @@ export function Login() {
     try {
        await login(values).unwrap();
       
-      navigate("/", { replace: true });
+      navigate("/dashboard", { replace: true });
     } catch (err) {
       setError(getErrorMessage(err));
     }
