@@ -1,8 +1,15 @@
 
 import { ArrowUpRight, Workflow } from "lucide-react";
-import { ThemeSwitcher } from "../../../components/shared/ThemeSwitcher";
+import { ThemeSwitcher } from "./ThemeSwitcher";
 
-export function Navbar() {
+interface NavbarProps {
+  variant?: "landing" | "auth";
+}
+export function Navbar({ variant = "landing" }: NavbarProps) {
+
+  const sectionHref = (section: string) =>
+  variant === "auth" ? `/#${section}` : `#${section}`;
+
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur-xl">
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-10">
@@ -16,13 +23,13 @@ export function Navbar() {
         </a>
 
         <div className="hidden items-center gap-9 md:flex">
-          <a href="#features" className="text-sm text-muted transition hover:text-foreground">
+          <a href={sectionHref("features")} className="text-sm text-muted transition hover:text-foreground">
             Features
           </a>
-          <a href="#workflow" className="text-sm text-muted transition hover:text-foreground">
+          <a href={sectionHref("workflow")} className="text-sm text-muted transition hover:text-foreground">
             How it works
           </a>
-          <a href="#about" className="text-sm text-muted transition hover:text-foreground">
+          <a href={sectionHref("about")} className="text-sm text-muted transition hover:text-foreground">
             About
           </a>
         </div>

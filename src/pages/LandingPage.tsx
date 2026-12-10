@@ -1,5 +1,5 @@
 
-import { Navbar } from "../features/landing/components/Navbar";
+import { Navbar } from "../components/shared/Navbar";
 import { HeroSection } from "../features/landing/components/HeroSection";
 import { FeaturesSection } from "../features/landing/components/FeaturesSection";
 import { WorkflowSection } from "../features/landing/components/WorkflowSection";
@@ -10,7 +10,7 @@ import { Footer } from "../features/landing/components/Footer";
 export function LandingPage() {
   return (
     <>
-      <Navbar />
+      <Navbar variant="landing" />
 
       <main>
         <HeroSection />
